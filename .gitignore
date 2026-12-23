@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+
+# Generated data, model checkpoints, caches, and outputs
+outputs/
+data/
+checkpoints/
+results/
+filters/
+*.pt
+*.npz
+*.cat
+*.csv.gz
+
+# Editors & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
